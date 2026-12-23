@@ -1,0 +1,1 @@
+{"name": "keep neodor mother awake", "on": {"schedule": [{"cron": "*/10 * * * *"}], "workflow_dispatch": {}}, "jobs": {"ping": {"runs-on": "ubuntu-latest", "timeout-minutes": 3, "steps": [{"run": "curl -fsS -m 90 https://neodor-mother.onrender.com/api/health || true"}]}}}
